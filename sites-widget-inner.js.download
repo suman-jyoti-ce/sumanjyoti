@@ -1,0 +1,3 @@
+// Sharing runs on the isolated toolbar origin, never in the generated Site.
+import { mountSitesToolbarFrame } from "./sites-widget.js";
+mountSitesToolbarFrame();
